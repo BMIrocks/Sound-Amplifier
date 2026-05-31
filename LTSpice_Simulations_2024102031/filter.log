@@ -1,0 +1,13 @@
+LTspice 24.0.12 for Windows
+Circuit: * C:\Het Selarka\SEM 4\EW-2\LTSpice_Simulations_2024102031\LTSpice_Simulations_2024102031\filter.asc
+Start Time: Tue Feb 17 12:40:29 2026
+solver = Normal
+Maximum thread count: 20
+tnom = 27
+temp = 27
+method = modified trap
+WARNING: Less than two connections to node v+.  This node is used by v1.
+WARNING: Less than two connections to node v-.  This node is used by v2.
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.098 seconds.
+

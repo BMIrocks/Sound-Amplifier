@@ -1,0 +1,25 @@
+LTspice 24.0.12 for Windows
+Circuit: * C:\Het Selarka\SEM 4\EW-2\LTSpice_Simulations_2024102031\LTSpice_Simulations_2024102031\Audio_Amplifier_Design (1).asc
+Start Time: Wed Mar  4 21:43:28 2026
+solver = Normal
+Maximum thread count: 20
+tnom = 27
+temp = 27
+method = modified trap
+WARNING: Node N004 is floating.
+
+Direct Newton iteration for .op point succeeded.
+Note: .fourier statements are only valid with a .tran command.
+      No Fourier analysis performed.
+
+Note: .fourier statements are only valid with a .tran command.
+      No Fourier analysis performed.
+
+Note: .fourier statements are only valid with a .tran command.
+      No Fourier analysis performed.
+
+Note: .fourier statements are only valid with a .tran command.
+      No Fourier analysis performed.
+
+Total elapsed time: 0.123 seconds.
+

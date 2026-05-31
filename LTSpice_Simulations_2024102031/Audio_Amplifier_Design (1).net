@@ -1,0 +1,56 @@
+* C:\Het Selarka\SEM 4\EW-2\LTSpice_Simulations_2024102031\LTSpice_Simulations_2024102031\Audio_Amplifier_Design (1).asc
+Q1 N007 Vin1 N008 0 BC547B
+Q2 N005 N002 N008 0 BC547B
+RC1 V+ N007 560
+RC2 V+ N005 560
+RE1 N008 V- 2.1k
+Vin1 Vin1 0 SINE(0 10m 1k) AC 1 0
+V1 V+ 0 5
+V2 V- 0 -5
+C1 V_preamp N005 100µ
+R1 V+ V_preamp 180k
+R2 V_preamp V- 20k
+R3 V+ V_C 23k
+R4 V_E V_inter 830
+R5 V_inter V- 1150
+Q3 V_C V_preamp V_E 0 BC547B
+C2 V_gain V_C 100µ
+C3 V_inter V- 100µ
+XU1 0 N001 V12+ V12- V_filter UA741
+R6 N004 V_gain 538k
+C4 N001 N004 57n
+R7 V_filter N001 561k
+C5 V_filter N001 8p
+V3 V12+ 0 12
+V4 V12- 0 -12
+Q6 V+ V1 V_out 0 TIP31A
+R8 V_out 0 10
+Q7 V- V2 V_out 0 TIP32
+D3 V1 N006 1N4148
+D4 N006 V2 1N4148
+R9 V2 V- 1k
+R10 V+ V1 1k
+C6 V1 V_filter 200µ
+C8 V2 V_filter 200µ
+XU2 0 N003 V12+ V12- N002 UA741
+R11 Vin1 N003 5k
+R12 N003 N002 5k
+.model D D
+.lib C:\Users\HET\AppData\Local\LTspice\lib\cmp\standard.dio
+.model NPN NPN
+.model PNP PNP
+.lib C:\Users\HET\AppData\Local\LTspice\lib\cmp\standard.bjt
+.ac dec 1000 1 300k
+.four 1000 4 -1 V(V_out)
+.four 1000 4 -1 V(V_gain)
+.four 1000 4 -1 V(V_preamp)
+.four 1000 4 -1 V(V_filter)
+.include "./tip31a.lib"
+.include "./tip32a.lib"
+.include "./UA741.301"
+* Model Files Import
+* Simulation Commands
+* THD Analaysis
+* Highly optimised for final THD around 5%\nView Spice output log by clicking CTRL+L for complete THD Analaysis
+.backanno
+.end

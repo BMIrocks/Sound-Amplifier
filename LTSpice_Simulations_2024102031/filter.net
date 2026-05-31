@@ -1,0 +1,16 @@
+* C:\Het Selarka\SEM 4\EW-2\LTSpice_Simulations_2024102031\LTSpice_Simulations_2024102031\filter.asc
+XU1 0 N001 V12+ V12- V_filter UA741
+R1 N003 N002 550k
+C1 N001 N003 60n
+R2 V_filter N001 550k
+C2 V_filter N001 9p
+V1 V+ 0 5
+V2 V- 0 -5
+V3 V12+ 0 12
+V4 V12- 0 -12
+V5 N002 0 SINE(0 3 20k) AC 1
+.ac dec  1000 1 10Meg
+.inc UA741.301
+* .tran 10m
+.backanno
+.end
